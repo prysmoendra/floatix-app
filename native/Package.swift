@@ -13,5 +13,6 @@ let package = Package(
         .target(name: "FloatixCore"),
         .executableTarget(name: "Floatix", dependencies: ["FloatixCore"]),
         .executableTarget(name: "FloatixChecks", dependencies: ["FloatixCore"]),
+        .executableTarget(name: "FloatixSpike"),  // SPIKE ScreenCaptureKit, dibuang
     ]
 )
